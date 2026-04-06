@@ -1,0 +1,27 @@
+{
+    "name": "joaopedro/sistema-hospedagem",
+    "description": "Sistema para gerencimento de hospedes",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Joaopedro\\SistemaHospedagem\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Jp-ctrl983",
+            "email": "joao.fernandes37.pedro@gmail.com"
+        }
+    ],
+    "require": {
+        "psr/http-message": "^2.0",
+        "nyholm/psr7": "^1.8",
+        "nyholm/psr7-server": "^1.1",
+        "psr/http-server-handler": "^1.0",
+        "psr/container": "^2.0",
+        "php-di/php-di": "^7.1",
+        "league/plates":"^3.6",
+        "dompdf/dompdf": "^3.1"
+    }
+}

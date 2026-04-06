@@ -1,0 +1,28 @@
+.container_erro {
+    display: flex;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 9999;
+
+
+    justify-content: center;
+    align-items: center;
+}
+
+.flash_msg {
+    background: #fff;
+    padding: 20px;
+    border-radius: 6px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+.img_verificar {
+    width: 124px;
+}

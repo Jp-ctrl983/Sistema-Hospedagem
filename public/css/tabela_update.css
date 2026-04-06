@@ -1,0 +1,174 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f7f9fc;
+    margin: 0;
+    padding: 40px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.container {
+    margin-top: 0;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    min-width: 700px;
+}
+
+thead {
+    background-color: #f1f3f7;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    color: #333;
+    font-weight: 600;
+}
+
+td {
+    color: #555;
+    vertical-align: middle;
+    font-size: 10pt;
+}
+
+tr:hover {
+    background-color: #f9fbff;
+}
+
+.btn {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.btn-update {
+    background-color: #007bff;
+    margin-right: 6px;
+}
+
+.btn-update:hover {
+    background-color: #0069d9;
+}
+
+.btn-pdf {
+    background-color: #28a745;
+}
+
+.btn-pdf:hover {
+    background-color: #218838;
+}
+
+.btn-voltar {
+    margin-left: 92.78%;
+    margin-top: 10px;
+    background-color: #6c757d;
+    font-size: 15px;
+    text-align: center;
+}
+
+.excluir {
+    background-color: #e04848;
+}
+
+.actions {
+    white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+    body {
+        padding: 20px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 9pt;
+        min-width: 600px;
+    }
+
+    .btn {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    h2 {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .container {
+        padding: 10px;
+        border-radius: 6px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        min-width: 500px;
+    }
+
+    th,
+    td {
+        padding: 8px 10px;
+    }
+
+    .btn {
+        padding: 6px 8px;
+        font-size: 11px;
+    }
+
+    .btn-update {
+        margin-right: 4px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    th,
+    td {
+        padding: 6px 8px;
+        font-size: 9pt;
+    }
+
+    .btn {
+        display: block;
+        margin: 4px 0;
+        text-align: center;
+        width: 100%;
+    }
+
+    .actions {
+        white-space: normal;
+    }
+}

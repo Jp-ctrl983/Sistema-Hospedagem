@@ -1,0 +1,176 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f7f9fc;
+    margin: 0;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px 35px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    max-width: 850px;
+    width: 100%;
+}
+
+h2 {
+    margin-bottom: 25px;
+    color: #222;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.form-group {
+    flex: 1 1 48%;
+}
+
+label {
+    font-weight: 600;
+    color: #333;
+    display: block;
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.15);
+}
+
+.btn-submit {
+    background-color: #007bff;
+    color: #fff;
+    font-weight: 500;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-size: 16px;
+    margin: 10px auto;
+    width: 80%;
+}
+
+.btn-submit:hover {
+    background-color: #0069d9;
+}
+
+.btn-voltar {
+    display: block;
+    text-align: center;
+    background-color: #6c757d;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: background 0.3s ease;
+    margin: auto;
+    width: 77.8%;
+}
+
+.btn-voltar:hover {
+    background-color: #5a6268;
+}
+
+@media (max-width: 900px) {
+    body {
+        padding: 25px;
+    }
+
+    .container {
+        padding: 25px;
+    }
+
+    .grid {
+        gap: 20px;
+    }
+
+    .form-group {
+        flex: 1 1 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    input {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+
+    .btn-submit,
+    .btn-voltar {
+        font-size: 14px;
+        padding: 10px;
+        width: 77.6%;
+    }
+}
+
+@media (max-width: 400px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    input {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .btn-submit,
+    .btn-voltar {
+        font-size: 13px;
+        padding: 8px;
+        width: 77.6%;
+    }
+}
